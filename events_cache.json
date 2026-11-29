@@ -1645,6 +1645,21 @@
     },
     {
       "city": "יהוד",
+      "title": "סדנת בית בובות מאיר בעיצוב אישי בשני מפגשים",
+      "date": "2027-02-03",
+      "date_text": "2027-02-03T17:00",
+      "url": "https://yehud-monosson.muni.il/events/%d7%a1%d7%93%d7%a0%d7%aa-%d7%91%d7%99%d7%aa-%d7%91%d7%95%d7%91%d7%95%d7%aa-%d7%9e%d7%90%d7%99%d7%a8-%d7%91%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%90%d7%99%d7%a9%d7%99-%d7%91%d7%a9%d7%a0%d7%99-%d7%9e-5/",
+      "description": "",
+      "category": "117",
+      "audience": "",
+      "score": 2,
+      "special": false,
+      "image": "",
+      "age_label": "",
+      "event_type": "הצגות"
+    },
+    {
+      "city": "יהוד",
       "title": "סדנת לגו רובוטי לילדים WeDo2- מתחילים",
       "date": "2026-12-02",
       "date_text": "2026-12-02T17:00",
@@ -1656,6 +1671,21 @@
       "special": false,
       "image": "",
       "age_label": "",
+      "event_type": "אחר"
+    },
+    {
+      "city": "יהוד",
+      "title": "מסיבת פורים עם ריתמוזיקה",
+      "date": "2027-03-11",
+      "date_text": "2027-03-11T17:30",
+      "url": "https://yehud-monosson.muni.il/events/%d7%9e%d7%a1%d7%99%d7%91%d7%aa-%d7%a4%d7%95%d7%a8%d7%99%d7%9d-%d7%a2%d7%9d-%d7%a8%d7%99%d7%aa%d7%9e%d7%95%d7%96%d7%99%d7%a7%d7%94/",
+      "description": "",
+      "category": "7",
+      "audience": "",
+      "score": 2,
+      "special": false,
+      "image": "",
+      "age_label": "גיל הרך",
       "event_type": "אחר"
     },
     {
